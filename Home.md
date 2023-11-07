@@ -14,3 +14,5 @@ obdiag-1.3.0版本支持以下功能：
 * 一键收集OBPROXY的日志
 
 * 一键分析OceanBase日志，给出分析报告
+
+* 支持一键巡检OceanBase集群，给出巡检报告
