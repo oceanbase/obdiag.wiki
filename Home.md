@@ -3,7 +3,7 @@ OceanBase是原生分布式数据库系统，故障根因分析通常是比较�
 
 ## Oceanbase Diagnostic Tool 功能特性
 obdiag现有功能包含了对于OceanBase日志、SQL Audit以及OceanBase进程堆栈等信息进行的扫描、收集，可以在OceanBase集群不同的部署模式下（OCP，OBD或用户根据文档手工部署）实现一键执行。未来还会将已有的SQL Reviewer(OceanBase的SQL审核工具)和SQL Diagnoser(OceanBase的敏捷SQL诊断工具)进行整合，扩展工具在SQL层面的诊断能力。
-obdiag-1.4.0版本支持以下功能：
+obdiag-1.5.0版本支持以下功能：
 
 * 一键收集OceanBase日志
 * 一键收集AWR报告
@@ -16,3 +16,9 @@ obdiag-1.4.0版本支持以下功能：
 * 一键分析OceanBase日志，给出分析报告
 
 * 支持一键巡检OceanBase集群，给出巡检报告
+
+* 一键全链路诊断功能
+* 支持遥测功能
+* 支持obproxy的版本巡检功能
+* 支持 sysbench 压测进行时的巡检；
+* 支持docker形态部署的OceanBase集群一键诊断功能
