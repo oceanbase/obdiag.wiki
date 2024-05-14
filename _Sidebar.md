@@ -8,3 +8,10 @@
 
 - ### [一键集群巡检](https://github.com/oceanbase/obdiag/wiki/401.obdiag%E2%80%90gather%E2%80%90normal%E2%80%90guide)
 - ### [关于集群巡检指标的详解](https://github.com/oceanbase/obdiag/wiki/371.analysis%E2%80%90of%E2%80%90check%E2%80%90indicators)
+
+## 一键信息收集
+
+- ### [一键常规信息收集](https://github.com/oceanbase/obdiag/wiki/401.obdiag%E2%80%90gather%E2%80%90normal%E2%80%90guide)
+- ### [一键场景化信息收集](https://github.com/oceanbase/obdiag/wiki/410.obdiag%E2%80%90gather%E2%80%90scene%E2%80%90guide)
+
+## [一键诊断分析](https://github.com/oceanbase/obdiag/wiki/450.obdiag%E2%80%90analyze%E2%80%90guide)
