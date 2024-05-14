@@ -15,3 +15,11 @@
 - ### [一键场景化信息收集](https://github.com/oceanbase/obdiag/wiki/410.obdiag%E2%80%90gather%E2%80%90scene%E2%80%90guide)
 
 ## [一键诊断分析](https://github.com/oceanbase/obdiag/wiki/450.obdiag%E2%80%90analyze%E2%80%90guide)
+
+## [一键根因分析](https://github.com/oceanbase/obdiag/wiki/460.obdiag%E2%80%90root%E2%80%90cause%E2%80%90analysis)
+
+## [外挂文件升级](https://github.com/oceanbase/obdiag/wiki/470.obdiag%E2%80%90update)
+
+## [遥测功能](https://github.com/oceanbase/obdiag/wiki/480.telemetry)
+
+## [FAQ](https://github.com/oceanbase/obdiag/wiki/500.obdiag%E2%80%90FAQ)
